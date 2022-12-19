@@ -8,7 +8,8 @@
 * Electric motors
 * Sensors
 * Controller
+
 **WORKING PRINCIPLE:**
-* MECHANISM:* 
+* MECHANISM:
 
 

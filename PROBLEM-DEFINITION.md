@@ -33,7 +33,7 @@
 
 
 ## **1.2b Problem Definition**
-Design a bot that is Semi-automatic, which is light weight . The bot should be good looking, and portable. It should be built with high heat resistant material. The bot should be user friendly.
+Design a semi-automatic bot, which is light weight. The appearance of bot should be good and it should be portable. Building material of bot must be highly heat resistant. The bot should be user friendly.
 
 ***
 
@@ -49,7 +49,7 @@ Design a bot that is Semi-automatic, which is light weight . The bot should be g
 |6| The size of the bot should be 2ftx2ftx2ft|
 
 ## **1.3b Problem Definition**
-Design a bot that should not cost more than 5000 rupees. the bot should be able to perform yagna for 2-5 minutes. It should be able to store 1 type of wood and pick approximately 1kg of weight. it should be able to pour ghee into the yagna kundala depending upon the yagna. The size of the bot should be 2ftx2ftx2ft.
+Design a bot that should not cost more than 5000 rupees. The bot should be able to perform yagna for 2-5 minutes. It should be able to store 1 type of wood and picking capacity approximately 1kg of weight. Interval of pouring the ghee into the yagna kundala would be depending upon the yagna. The size of the bot should be 2ftx2ftx2ft.
 
 ***
 

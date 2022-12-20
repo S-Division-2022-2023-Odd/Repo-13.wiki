@@ -58,7 +58,7 @@ Design a bot that should not cost more than 5000 rupees. the bot should be able 
 |**SL.NO**| **Functions**|
 |---------|--------------|
 |1| The bot should perform yagna|
-|2| The bot should be able to pick the wood, pour ghee, and chant mantras|
+|2| The bot should be able to pick the wood/cowdung cakes, pour ghee, and chant mantras|
 |3| The bot should indicate if the wood is out of stock|
 
 ## **1.4b Problem Definition**

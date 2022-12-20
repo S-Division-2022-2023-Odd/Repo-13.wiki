@@ -1,0 +1,2 @@
+# What is mechatronics?
+Mechatronics is not a study of the interactions of electrical and mechanical engineering, rather it is a study of electro-mechanical interactions with other technical systems like electronics, robotics, telecommunication engineering, control engineering, systems engineering and computer engineering.

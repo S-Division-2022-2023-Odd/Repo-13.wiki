@@ -21,6 +21,9 @@
 ## **1.1b Problem Definition**
 Design a Semi-automatic poojari bot, that performs yagna. The bot should be good looking, light weight, small size and portable. The bot should be built with highly heat resistant material, it should be user friendly. The cost of the bot should not exceed 5000 rupees, it should be able to perform yagna for at least 2-8 minutes. It should be able to store 1 type of wood. The size the bot should be 2ft,2ft,2ft. It should be able to pick at least 1kg of weight and pour ghee in yagna kundala depending upon the yagna. The major function of the bot is to perform yagna. It should be able to pick wood, pour ghee, chant mantras. It should also indicate if the wood is out of stock.
 
+***
+
+
 ## **1.2a Identifying objectives**
 |**SL.NO**| **OBJECTIVES**|
 |---------|---------------|
@@ -35,6 +38,9 @@ Design a Semi-automatic poojari bot, that performs yagna. The bot should be good
 ## **1.2b Problem Definition**
 Design a bot that is Semi-automatic, which is light weight and small in size. The bot should be good looking, which is portable. It should be built with high heat resistant material. The bot should be user friendly.
 
+***
+
+
 ## **1.3a Identifying Constraints**
 |**SL.NO**| **Constraints**|
 |---------|----------------|
@@ -47,6 +53,9 @@ Design a bot that is Semi-automatic, which is light weight and small in size. Th
 ## **1.3b Problem Definition**
 Design a bot that should not cost more than 5000 rupees. the bot should be able to perform yagna for 2-8 minutes. It should be able to store 1 type of wood and pick approximately 1kg of weight. it should be able to pour ghee into the yagna kundala depending upon the yagna.
 
+***
+
+
 ## **1.4a Identifying Functions**
 |**SL.NO**| **Functions**|
 |---------|--------------|
@@ -57,3 +66,5 @@ Design a bot that should not cost more than 5000 rupees. the bot should be able 
 ## **1.4b Problem Definition**
 Design a bot that performs yagna. It should be able to pick wood, pour ghee, and chant mantras. It should indicate if the wood is out of stock      
 
+
+***

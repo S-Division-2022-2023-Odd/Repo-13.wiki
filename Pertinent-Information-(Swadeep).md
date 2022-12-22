@@ -14,19 +14,20 @@ Mechatronics is not a study of the interactions of electrical and mechanical eng
 1. Controllers
 1. LED'S
 
-Simple mechanism
-All mechanism having four links are the simple mechanism
+## WORKING PRINCIPLE
+ Mechanisn: Conveyer belt mechanism 
 
-Four-bar mechanism
-As the name implies, it has four links and so it is a simple mechanism. In addition to 4 links, it also consists of 4 turning pairs.
-
-Crank: A link which can completely rotate around its joint
-
-Rocker: A link which can partially rotate around its joint
-
-![](https://mechtics.com/wp-content/uploads/2018/04/mechanism.gif)
+![R](https://user-images.githubusercontent.com/120122124/209129904-658254cf-c547-4eb2-95a5-cbae0e7a0e88.jpg)
 
 
 
-link:https://mechtics.com/machine/mechanics-of-machines/mechanism-and-types-of-mechanism-in-mechanical-engineering/
-     https://mechtics.com/wp-content/uploads/2018/04/mechanism.gif
+What is a Conveyor Belt System?
+Conveyor systems are mechanical structures that transport material from one location to another. It consists of drive mechanisms such as motors to move a transport material, commonly a belt. The material is carried by the belt and follows the belt movement to move to the target location. Additional components can include chains, rollers, pulleys, and wheels.
+
+### Rotator mechanism
+Rotatary mechanisms helps the rotational movement. In the present we would be using the rotational mechanism for the movement of the material( cowdung, grass) into the kundala.
+
+
+![adsfgh](https://user-images.githubusercontent.com/120122124/209138664-2ba350ab-df61-47f5-94a3-377b8a393b86.png)
+
+Source:https://en.wikipedia.org/wiki/Conveyor_belt

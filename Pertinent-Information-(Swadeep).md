@@ -4,3 +4,5 @@ Mechatronics is not a study of the interactions of electrical and mechanical eng
  ![image](https://user-images.githubusercontent.com/120122124/208688015-48428083-4609-44c7-8dc7-a321afcd0063.png)
 
 # PROTOTYPE: POOJARI BOT
+
+     A robot is a machine—especially one programmable by a computer—capable of carrying out a complex series of actions automatically. Keeping this in mind the robot carries out various function to achieve the task of performing yagna.

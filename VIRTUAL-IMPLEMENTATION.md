@@ -7,6 +7,10 @@
 ![fj drawio (1)](https://user-images.githubusercontent.com/120122124/213472003-ccd62ff3-18aa-48fc-b86d-cc1abd4f3589.svg)
 ### SYSTEM FLOWCHART:
 ![gvi drawio (1)](https://user-images.githubusercontent.com/120122124/213474978-785cd393-152d-47f9-8a0f-bfa85cbdb5e9.svg)
-
+## Bill of materials:
+|Sl.no|Part Name|material of the part|Discription about the part|Quantity|Fabrication(if required)|
+|-----|---------|--------------------|--------------------------|--------|------------------------|
+|1||||||
+|1||||||
 
 

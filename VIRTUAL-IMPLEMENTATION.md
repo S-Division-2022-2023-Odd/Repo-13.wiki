@@ -10,12 +10,12 @@
 ## Bill of materials:
 |Sl.no|Part Name|material of the part|Discription about the part|Quantity|Fabrication(if required)|
 |-----|---------|--------------------|--------------------------|--------|------------------------|
-|1||||||
-|2||||||
-|3||||||
-|4||||||
-|5||||||
-|6||||||
+|1|DC Motor|-||2||
+|2|DC motor relay|-||2||
+|3|IR sensor|_||1||
+|4|Ultra-sonic sensor|-||1||
+|5|LED|-||1||
+|6|Aurdino mega 2560|-||1||
 |7||||||
 |8||||||
 |9||||||

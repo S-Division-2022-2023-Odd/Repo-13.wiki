@@ -16,11 +16,11 @@
 |4|Ultra-sonic sensor|-||1||
 |5|LED|-||1||
 |6|Aurdino mega 2560|-||1||
-|7||||||
-|8||||||
-|9||||||
-|10||||||
-|11||||||
+|7|Slider Crank Mechanish|acrylic sheets|thickness varies|400mm*400mm|Laser cutting|
+|8|Storing mechanism|Acrylic sheect|8mm|200mm*200mm|Laser cutting|
+|9|Base for storing|Foam sheets|8mm|-||
+|10|Kundala|Foam sheet|4mm|150mm*150mm||
+|11|Dispensor|Foam sheet|Varying thickness|400mm*400mm||
 |12||||||
 |13||||||
 

@@ -21,6 +21,12 @@
 |9|Base for storing|Foam sheets|8mm|-||
 |10|Kundala|Foam sheet|4mm|150mm*150mm||
 |11|Dispensor|Foam sheet|Varying thickness|400mm*400mm||
-|12||||||
-|13||||||
+|12|L Clamps|||20||
+|13|Bread board|Aurdino|Project board GL-12|1||
+|14|Male to male wires|Aurdino||15||
+|15|Buzzer|Indicating part|DC 3-24V|1||
+|16|Male to female wire|Aurdino||15||
+|17|Adapter|slider mechanism|12V 1Ampere|2||
+|18|bolts|||40||
+
 
